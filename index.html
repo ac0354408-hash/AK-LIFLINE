@@ -3,9 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AK LIFE LINE | 24×7 Emergency Ambulance</title>
+<title>AK LIFE LINE | Ambulance Service</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;900&display=swap" rel="stylesheet">
+<meta name="description" content="24x7 Ambulance & Funeral Services in Delhi NCR">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
 
 <style>
 
@@ -17,109 +19,88 @@ font-family:'Poppins',sans-serif;
 }
 
 body{
-background:#eef5ff;
+background:#eef6ff;
+color:#222;
 }
 
 header{
-background:linear-gradient(90deg,#c40000,#ff3535);
-padding:18px 8%;
+background:#0066cc;
+padding:18px;
 display:flex;
 justify-content:space-between;
 align-items:center;
-position:fixed;
-width:100%;
+position:sticky;
 top:0;
-z-index:999;
-box-shadow:0 5px 20px rgba(0,0,0,.25);
+z-index:1000;
 }
 
 .logo{
-font-size:32px;
-font-weight:900;
-color:#fff;
-letter-spacing:1px;
+font-size:28px;
+font-weight:bold;
+color:white;
 }
 
-header a{
+nav a{
+color:white;
 text-decoration:none;
-color:#fff;
-margin-left:20px;
+margin:15px;
 font-weight:bold;
 }
 
 .hero{
-height:100vh;
-background:
-linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
-url("https://images.unsplash.com/photo-1587745416684-47953f16f02f?auto=format&fit=crop&w=1600&q=80");
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url("hero.jpg");
 background-size:cover;
 background-position:center;
-display:flex;
-justify-content:center;
-align-items:center;
-text-align:center;
-padding:20px;
-color:#fff;
+color:white;
 }
 
 .hero h1{
-font-size:65px;
-font-weight:900;
-text-shadow:2px 2px 20px black;
+font-size:55px;
 }
 
 .hero p{
 font-size:22px;
-margin:20px 0;
+margin:20px;
 }
 
 .btn{
 display:inline-block;
-padding:16px 35px;
-margin:10px;
-border-radius:40px;
-text-decoration:none;
-font-weight:bold;
-transition:.4s;
-}
-
-.call{
+padding:15px 35px;
 background:#ff0000;
 color:white;
+text-decoration:none;
+border-radius:40px;
+font-size:20px;
+margin:10px;
 }
 
-.call:hover{
-transform:scale(1.1);
-}
-
-.whatsapp{
-background:#25D366;
-color:white;
-}
-
-.section{
-padding:80px 8%;
+section{
+padding:70px 8%;
 }
 
 .title{
 text-align:center;
-font-size:45px;
-color:#d10000;
+font-size:40px;
+color:#0066cc;
 margin-bottom:40px;
 }
 
 .services{
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-gap:30px;
+gap:25px;
 }
 
 .card{
 background:white;
-padding:30px;
-border-radius:18px;
-text-align:center;
-box-shadow:0 10px 25px rgba(0,0,0,.15);
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 10px 20px rgba(0,0,0,.1);
 transition:.4s;
 }
 
@@ -127,67 +108,46 @@ transition:.4s;
 transform:translateY(-10px);
 }
 
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
 .card h2{
-margin:15px 0;
-color:#c40000;
+padding:15px;
+color:#0066cc;
 }
 
 .card p{
-line-height:28px;
+padding:0 15px 20px;
+}
+
+.call{
+position:fixed;
+bottom:25px;
+right:25px;
+background:red;
+color:white;
+width:65px;
+height:65px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:30px;
+text-decoration:none;
+box-shadow:0 10px 20px rgba(0,0,0,.4);
 }
 
 footer{
-background:#111;
+background:#003366;
 color:white;
-padding:40px;
 text-align:center;
-}
-
-.float-call{
-position:fixed;
-right:20px;
-bottom:20px;
-background:red;
-width:70px;
-height:70px;
-border-radius:50%;
-display:flex;
-justify-content:center;
-align-items:center;
-font-size:32px;
-text-decoration:none;
-color:white;
-box-shadow:0 0 25px red;
-animation:blink 1s infinite;
-}
-
-.float-whatsapp{
-position:fixed;
-right:20px;
-bottom:105px;
-background:#25D366;
-width:70px;
-height:70px;
-border-radius:50%;
-display:flex;
-justify-content:center;
-align-items:center;
-font-size:32px;
-text-decoration:none;
-color:white;
-}
-
-@keyframes blink{
-
-50%{
-transform:scale(1.12);
-box-shadow:0 0 40px red;
-}
-
+padding:25px;
 }
 
 </style>
-
 </head>
 
 <body>
@@ -198,144 +158,76 @@ box-shadow:0 0 40px red;
 🚑 AK LIFE LINE
 </div>
 
-<div>
+<nav>
 
 <a href="#">Home</a>
 
 <a href="#">Services</a>
 
+<a href="#">About</a>
+
+<a href="#">Gallery</a>
+
 <a href="#">Contact</a>
 
-</div>
+</nav>
 
 </header>
 
-<section class="hero">
+<div class="hero">
 
 <div>
 
-<h1>24×7 Emergency Ambulance</h1>
+<h1>24×7 Ambulance Service</h1>
 
-<p>
+<p>Fast • Safe • Reliable Emergency Ambulance</p>
 
-Fast Response • ICU Ambulance • Oxygen • Ventilator
+<a href="tel:8395892823" class="btn">Call Now</a>
 
-</p>
-
-<a class="btn call"
-href="tel:+918395892823">
-
-📞 Call Now
-
-</a>
-
-<a class="btn whatsapp"
-href="https://wa.me/918395892823">
-
-💬 WhatsApp
-
-</a>
+<a href="#" class="btn">Book Ambulance</a>
 
 </div>
 
-</section>
+</div>
 
-<section class="section">
+<section>
 
 <h1 class="title">
-
 Our Services
-
 </h1>
 
 <div class="services">
 
 <div class="card">
 
-<h2>🚑 Basic Ambulance</h2>
+<img src="ambulance1.jpg">
 
-<p>
+<h2>ICU Ambulance</h2>
 
-24×7 Emergency Patient Transport Service.
-
-</p>
+<p>24×7 ICU Ambulance with Oxygen, Ventilator & Trained Staff.</p>
 
 </div>
 
 <div class="card">
 
-<h2>❤️ ICU Ambulance</h2>
+<img src="ambulance2.jpg">
 
-<p>
+<h2>Dead Body Ambulance</h2>
 
-Fully Equipped ICU Ambulance With Oxygen.
-
-</p>
+<p>Safe Transportation with Freezer Box Facility.</p>
 
 </div>
 
 <div class="card">
 
-<h2>🫁 Ventilator Ambulance</h2>
+<img src="funeral.jpg">
 
-<p>
+<h2>Funeral Service</h2>
 
-Critical Care Ambulance Available Anytime.
-
-</p>
-
-</div>
-
-<div class="card">
-
-<h2>👨‍⚕️ Medical Team</h2>
-
-<p>
-
-Experienced Driver And EMT Staff.
-
-</p>
+<p>Complete Funeral Arrangement in Delhi NCR.</p>
 
 </div>
 
 </div>
 
 </section>
-
-<footer>
-
-<h2>🚑 AK LIFE LINE</h2>
-
-<h3>📞 8395892823</h3>
-
-<h3>📞 8395892823</h3>
-
-<p>
-
-Delhi • Noida • Gurugram • Ghaziabad
-
-</p>
-
-<p>
-
-Available 24×7 Emergency Service
-
-</p>
-
-</footer>
-
-<a href="tel:+918395892823" class="float-call">
-
-📞
-
-</a>
-
-<a href="https://wa.me/918395892823" class="float-whatsapp">
-
-💬
-
-</a>
-
-</body>
-
-</html>
