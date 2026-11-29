@@ -1,0 +1,99 @@
+<section class="gallery">
+
+<h2 class="title">Our Ambulance Gallery</h2>
+
+<div class="gallery-box">
+
+<div class="img-card">
+<img src="ambulance1.jpg" alt="ICU Ambulance">
+<div class="overlay">
+<h3>ICU Ambulance</h3>
+<p>24×7 Emergency Service</p>
+</div>
+</div>
+
+<div class="img-card">
+<img src="ambulance2.jpg" alt="Patient Transport">
+<div class="overlay">
+<h3>Patient Transfer</h3>
+<p>Safe & Fast Service</p>
+</div>
+</div>
+
+<div class="img-card">
+<img src="ambulance3.jpg" alt="Funeral Service">
+<div class="overlay">
+<h3>Funeral Service</h3>
+<p>Complete Arrangement</p>
+</div>
+</div>
+
+<div class="img-card">
+<img src="ambulance4.jpg" alt="Dead Body Ambulance">
+<div class="overlay">
+<h3>Dead Body Ambulance</h3>
+<p>Available Across India</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+.gallery{
+padding:80px 8%;
+background:#081a35;
+}
+
+.gallery-box{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.img-card{
+position:relative;
+overflow:hidden;
+border-radius:18px;
+box-shadow:0 15px 30px rgba(0,0,0,.4);
+}
+
+.img-card img{
+width:100%;
+height:280px;
+object-fit:cover;
+transition:.5s;
+display:block;
+}
+
+.img-card:hover img{
+transform:scale(1.12);
+}
+
+.overlay{
+position:absolute;
+left:0;
+bottom:-100%;
+width:100%;
+padding:20px;
+background:linear-gradient(transparent,rgba(0,0,0,.9));
+color:#fff;
+transition:.5s;
+}
+
+.img-card:hover .overlay{
+bottom:0;
+}
+
+.overlay h3{
+font-size:24px;
+margin-bottom:8px;
+}
+
+.overlay p{
+font-size:15px;
+}
+
+</style>
